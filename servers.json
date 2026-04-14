@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "hfinn3",
+            "address": "https://anisette-v3-server-9lya.onrender.com"
+        }
+    ]
+}
